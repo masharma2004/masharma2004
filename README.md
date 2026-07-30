@@ -19,8 +19,8 @@
 
 - 🎓 **B.Tech CSE** @ **DCRUST, Sonipat** (2022 - 2026)
 - 💻 Passionate about **Microservices**, **Distributed Systems** & **Cloud-Native Apps**
-- 🔭 Currently working on **Semantic Ops Engine** - a scalable observability platform
-- 🌱 Learning **System Design** and **Cloud Architecture**
+- 🔭 Currently working on **.NET & Golang stuff**
+- 🌱 Learning **C#** and **.NET**
 - 📫 Reach me at **masharma2004@gmail.com**
 
 ---
